@@ -8,19 +8,19 @@
     "url": "https://ngcdn002.cnr.cn/live/jjzs/index.m3u8"
   },
   {
-    "name": "音乐之声",
-    "url": "https://ngcdn003.cnr.cn/live/yyzs/index.m3u8"
+    "name": "怀集音乐之声",
+    "url": "https://lhttp.qingting.fm/live/4804/64k.mp3"
   },
   {
-    "name": "中华之声",
-    "url": "https://ngcdn004.cnr.cn/live/zhzs/index.m3u8"
+    "name": "UFM 100.3",
+    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac"
   },
   {
-    "name": "文艺之声",
-    "url": "https://ngcdn007.cnr.cn/live/wyzs/index.m3u8"
+    "name": "雨声轻音乐",
+    "url": "https://stream.zeno.fm/689zc32y4x8uv"
   },
   {
     "name": "老年之声",
-    "url": "https://ngcdn008.cnr.cn/live/lnzs/index.m3u8"
+    "url": "https://lhttp.qingting.fm/live/20211701/64k.mp3"
   }
 ]
